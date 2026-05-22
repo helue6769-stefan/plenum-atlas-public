@@ -127,10 +127,27 @@ Built with [Tauri 2](https://tauri.app/) (Rust) + React 18 + TypeScript + WebGL 
 - [Handbook (English, PDF)](https://pixelplenum.com/docs/Plenum_Atlas_Handbook_EN.pdf)
 - [Handbuch (Deutsch, PDF)](https://pixelplenum.com/docs/Plenum_Atlas_Handbuch_DE.pdf)
 
+## Also by pixelplenum
+
+<a href="https://github.com/helue6769-stefan/plenum-globe-public"><strong>Plenum Globe</strong></a> — Interactive 3D globe visualizations from CSV & Excel. Same philosophy: offline, no subscription, GDPR-compliant. Perfect companion to Plenum Atlas when you need a rotating globe instead of a flat map.
+
+Visit [pixelplenum.com](https://pixelplenum.com) for all products.
+
 ## License
 
-Sample data and documentation: [CC BY 4.0](LICENSE)
-Software: Proprietary — see [pixelplenum.com](https://pixelplenum.com/plenum-atlas.html) for purchase.
+| Content | License |
+|---------|---------|
+| Sample data (`sample-data/`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to use, share, and adapt with attribution |
+| Documentation (`docs/`, `README.md`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Plenum Atlas software | Proprietary — [purchase on pixelplenum.com](https://pixelplenum.com/plenum-atlas.html) |
+
+See [LICENSE](LICENSE) for details.
+
+## Support
+
+If you find this useful, please give the repo a star — it helps others discover Plenum Atlas.
+
+Questions or feedback? Visit [pixelplenum.com](https://pixelplenum.com) or open an [issue](https://github.com/helue6769-stefan/plenum-atlas-public/issues).
 
 ---
 
