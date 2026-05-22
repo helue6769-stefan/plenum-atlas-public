@@ -1,0 +1,43 @@
+# Source: Compiled from public geographic databases (approximate coordinates)
+# Fields: City, Country, ISO_A2, Latitude, Longitude, Category, Population_Million
+City,Country,ISO_A2,Latitude,Longitude,Category,Population_Million
+Tokyo,Japan,JP,35.6762,139.6503,Megacity,37.4
+Delhi,India,IN,28.7041,77.1025,Megacity,32.9
+Shanghai,China,CN,31.2304,121.4737,Megacity,28.5
+Sao Paulo,Brazil,BR,-23.5505,-46.6333,Megacity,22.4
+Mexico City,Mexico,MX,19.4326,-99.1332,Megacity,21.8
+Cairo,Egypt,EG,30.0444,31.2357,Megacity,21.3
+Mumbai,India,IN,19.0760,72.8777,Megacity,21.0
+Beijing,China,CN,39.9042,116.4074,Megacity,20.9
+Dhaka,Bangladesh,BD,23.8103,90.4125,Megacity,22.5
+Osaka,Japan,JP,34.6937,135.5023,Megacity,19.1
+New York,United States,US,40.7128,-74.0060,Megacity,18.8
+Karachi,Pakistan,PK,24.8607,67.0011,Megacity,16.8
+Istanbul,Turkey,TR,41.0082,28.9784,Megacity,15.6
+Buenos Aires,Argentina,AR,-34.6037,-58.3816,Major City,15.3
+Lagos,Nigeria,NG,6.5244,3.3792,Megacity,15.4
+London,United Kingdom,GB,51.5074,-0.1278,Major City,9.5
+Paris,France,FR,48.8566,2.3522,Major City,11.2
+Berlin,Germany,DE,52.5200,13.4050,Major City,3.7
+Moscow,Russia,RU,55.7558,37.6173,Megacity,12.5
+Sydney,Australia,AU,-33.8688,151.2093,Major City,5.3
+Toronto,Canada,CA,43.6532,-79.3832,Major City,6.2
+Singapore,Singapore,SG,1.3521,103.8198,Major City,5.9
+Dubai,UAE,AE,25.2048,55.2708,Major City,3.5
+Seoul,South Korea,KR,37.5665,126.9780,Megacity,9.9
+Bangkok,Thailand,TH,13.7563,100.5018,Major City,10.7
+Lima,Peru,PE,-12.0464,-77.0428,Major City,10.7
+Jakarta,Indonesia,ID,-6.2088,106.8456,Megacity,10.6
+Nairobi,Kenya,KE,-1.2921,36.8219,Major City,4.9
+Cape Town,South Africa,ZA,-33.9249,18.4241,Major City,4.6
+Bogota,Colombia,CO,4.7110,-74.0721,Major City,7.4
+Santiago,Chile,CL,-33.4489,-70.6693,Major City,6.8
+Los Angeles,United States,US,34.0522,-118.2437,Major City,12.5
+San Francisco,United States,US,37.7749,-122.4194,Tech Hub,0.9
+Zurich,Switzerland,CH,47.3769,8.5417,Financial Hub,1.4
+Amsterdam,Netherlands,NL,52.3676,4.9041,Major City,1.2
+Stockholm,Sweden,SE,59.3293,18.0686,Major City,1.0
+Rome,Italy,IT,41.9028,12.4964,Major City,4.3
+Madrid,Spain,ES,40.4168,-3.7038,Major City,6.7
+Warsaw,Poland,PL,52.2297,21.0122,Major City,1.8
+Vienna,Austria,AT,48.2082,16.3738,Major City,1.9

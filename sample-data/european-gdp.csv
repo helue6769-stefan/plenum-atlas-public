@@ -1,0 +1,36 @@
+# Source: IMF World Economic Outlook 2024 (estimated, nominal GDP in billion USD)
+# Fields: Country, ISO_A3, ISO_A2, GDP_Billion_USD, GDP_Per_Capita_USD, EU_Member
+Country,ISO_A3,ISO_A2,GDP_Billion_USD,GDP_Per_Capita_USD,EU_Member
+Germany,DEU,DE,4456,52824,Yes
+United Kingdom,GBR,GB,3495,51075,No
+France,FRA,FR,3130,48224,Yes
+Italy,ITA,IT,2255,38161,Yes
+Russia,RUS,RU,2021,14042,No
+Spain,ESP,ES,1582,33090,Yes
+Netherlands,NLD,NL,1093,61770,Yes
+Turkey,TUR,TR,1108,12849,No
+Switzerland,CHE,CH,906,103312,No
+Poland,POL,PL,842,22393,Yes
+Sweden,SWE,SE,593,55873,Yes
+Belgium,BEL,BE,609,52428,Yes
+Norway,NOR,NO,579,104528,No
+Austria,AUT,AT,516,56802,Yes
+Ireland,IRL,IE,533,104039,Yes
+Denmark,DNK,DK,406,68898,Yes
+Finland,FIN,FI,300,53983,Yes
+Czech Republic,CZE,CZ,335,31368,Yes
+Portugal,PRT,PT,287,27949,Yes
+Romania,ROU,RO,350,18530,Yes
+Greece,GRC,GR,239,22341,Yes
+Hungary,HUN,HU,212,21907,Yes
+Ukraine,UKR,UA,179,4536,No
+Slovakia,SVK,SK,132,24344,Yes
+Luxembourg,LUX,LU,87,131384,Yes
+Bulgaria,BGR,BG,102,15030,Yes
+Croatia,HRV,HR,78,19896,Yes
+Lithuania,LTU,LT,77,27548,Yes
+Slovenia,SVN,SI,68,31588,Yes
+Latvia,LVA,LV,47,25031,Yes
+Estonia,EST,EE,42,31109,Yes
+Iceland,ISL,IS,31,80835,No
+Malta,MLT,MT,21,40964,Yes

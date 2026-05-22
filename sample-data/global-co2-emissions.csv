@@ -1,0 +1,38 @@
+# Source: Global Carbon Budget 2024 (estimated, MtCO2 = million tonnes CO2)
+# Fields: Country, ISO_A3, ISO_A2, CO2_MtCO2, Year, Per_Capita_tCO2
+Country,ISO_A3,ISO_A2,CO2_MtCO2,Year,Per_Capita_tCO2
+China,CHN,CN,11397,2023,8.0
+United States,USA,US,4853,2023,14.3
+India,IND,IN,2830,2023,2.0
+Russia,RUS,RU,1764,2023,12.2
+Japan,JPN,JP,1067,2023,8.7
+Germany,DEU,DE,594,2023,7.1
+Iran,IRN,IR,749,2023,8.5
+South Korea,KOR,KR,586,2023,11.3
+Saudi Arabia,SAU,SA,586,2023,15.8
+Indonesia,IDN,ID,619,2023,2.2
+Canada,CAN,CA,544,2023,13.4
+Brazil,BRA,BR,478,2023,2.2
+Turkey,TUR,TR,428,2023,5.0
+South Africa,ZAF,ZA,435,2023,7.2
+Mexico,MEX,MX,421,2023,3.3
+Australia,AUS,AU,381,2023,14.3
+United Kingdom,GBR,GB,327,2023,4.8
+Poland,POL,PL,293,2023,8.0
+Italy,ITA,IT,296,2023,5.0
+France,FRA,FR,283,2023,4.4
+Thailand,THA,TH,278,2023,3.9
+Vietnam,VNM,VN,267,2023,2.7
+Egypt,EGY,EG,243,2023,2.2
+Malaysia,MYS,MY,237,2023,7.0
+Pakistan,PAK,PK,213,2023,0.9
+Argentina,ARG,AR,165,2023,3.6
+Netherlands,NLD,NL,143,2023,8.1
+Philippines,PHL,PH,164,2023,1.4
+Nigeria,NGA,NG,117,2023,0.5
+Spain,ESP,ES,226,2023,4.8
+Chile,CHL,CL,87,2023,4.4
+Colombia,COL,CO,82,2023,1.6
+Sweden,SWE,SE,34,2023,3.2
+Norway,NOR,NO,40,2023,7.3
+Switzerland,CHE,CH,34,2023,3.9

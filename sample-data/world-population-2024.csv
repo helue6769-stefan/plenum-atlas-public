@@ -1,0 +1,43 @@
+# Source: United Nations World Population Prospects 2024 (estimated)
+# Fields: Country, ISO_A3, ISO_A2, Population, Continent
+Country,ISO_A3,ISO_A2,Population,Continent
+China,CHN,CN,1425178782,Asia
+India,IND,IN,1428627663,Asia
+United States,USA,US,341814420,North America
+Indonesia,IDN,ID,277534122,Asia
+Pakistan,PAK,PK,240485658,Asia
+Nigeria,NGA,NG,223804632,Africa
+Brazil,BRA,BR,216422446,South America
+Bangladesh,BGD,BD,172954319,Asia
+Russia,RUS,RU,144236933,Europe
+Mexico,MEX,MX,128455567,North America
+Ethiopia,ETH,ET,126527060,Africa
+Japan,JPN,JP,123294513,Asia
+Philippines,PHL,PH,117337368,Asia
+Egypt,EGY,EG,112716598,Africa
+DR Congo,COD,CD,102262808,Africa
+Vietnam,VNM,VN,99497680,Asia
+Turkey,TUR,TR,85816199,Asia
+Germany,DEU,DE,84482267,Europe
+United Kingdom,GBR,GB,67736802,Europe
+France,FRA,FR,64756584,Europe
+Thailand,THA,TH,71801279,Asia
+South Africa,ZAF,ZA,60414495,Africa
+Italy,ITA,IT,58870762,Europe
+Tanzania,TZA,TZ,67438106,Africa
+Kenya,KEN,KE,55100586,Africa
+South Korea,KOR,KR,51712619,Asia
+Colombia,COL,CO,52085168,South America
+Spain,ESP,ES,47519628,Europe
+Argentina,ARG,AR,45810928,South America
+Ukraine,UKR,UA,37000000,Europe
+Poland,POL,PL,36753736,Europe
+Canada,CAN,CA,40528396,North America
+Australia,AUS,AU,26638544,Oceania
+Saudi Arabia,SAU,SA,36947025,Asia
+Peru,PER,PE,34352719,South America
+Chile,CHL,CL,19629590,South America
+Netherlands,NLD,NL,17618299,Europe
+Sweden,SWE,SE,10612086,Europe
+Portugal,PRT,PT,10247605,Europe
+Norway,NOR,NO,5474360,Europe
